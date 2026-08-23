@@ -1,0 +1,6 @@
+{
+  "name": "The WBD Takeover",
+  "description": "A pass-and-play business simulation game where Paramount and Netflix battle across four rounds to acquire Warner Bros. Discovery.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,96 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --bg-main: #0a0a0f;
+    --surface: #12121a;
+    --border: #1e1e2e;
+    --gold: #c9a84c;
+    --paramount-blue: #1a3a6b;
+    --paramount-text: #4a90d9;
+    --netflix-red: #e50914;
+    --netflix-text: #ff4d4d;
+    --text-primary: #f0f0f0;
+    --text-secondary: #888899;
+    --timer-red: #ff3333;
+    --success: #2ecc71;
+    --danger: #e74c3c;
+  }
+
+  body {
+    background-color: var(--bg-main);
+    color: var(--text-primary);
+    font-family: 'Inter', sans-serif;
+  }
+}
+
+.font-cinzel {
+  font-family: 'Cinzel', serif;
+}
+
+.font-bebas {
+  font-family: 'Bebas Neue', sans-serif;
+  letter-spacing: 0.05em;
+}
+
+.font-inter {
+  font-family: 'Inter', sans-serif;
+}
+
+/* Screen Transitions */
+.screen-fade-in {
+  animation: fadeIn 300ms ease-in forwards;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(4px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Timeout Screen Flash */
+.timeout-flash {
+  animation: redFlash 200ms ease-out;
+}
+
+@keyframes redFlash {
+  0% {
+    background-color: rgba(255, 0, 0, 0.25);
+  }
+  100% {
+    background-color: transparent;
+  }
+}
+
+/* Timer Glow Pulse */
+.timer-pulse-0 {
+  animation: timerPulse 0.6s infinite alternate ease-in-out;
+}
+
+@keyframes timerPulse {
+  0% {
+    transform: scale(1);
+    filter: drop-shadow(0 0 4px #ff0000);
+  }
+  100% {
+    transform: scale(1.06);
+    filter: drop-shadow(0 0 16px #ff0000);
+  }
+}
+
+/* Shake Animation for Password Error */
+@keyframes inputShake {
+  0%, 100% { transform: translateX(0); }
+  20%, 60% { transform: translateX(-6px); }
+  40%, 80% { transform: translateX(6px); }
+}
+
+.animate-shake {
+  animation: inputShake 0.35s ease-in-out;
+}
+
